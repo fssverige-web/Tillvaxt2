@@ -1,0 +1,958 @@
+[
+  {
+    "id": "kraftlyftet-energieffektivisering",
+    "name": "Energieffektiviseringsstöd – Kraftlyftet effektiv energianvändning",
+    "region": "Svenska stöd",
+    "category": "Energi och klimat",
+    "fundingType": "Investeringsstöd",
+    "filters": [
+      "Energi",
+      "Investering"
+    ],
+    "description": "Investeringsstöd från Energimyndigheten till företag som vill göra energieffektiviserande investeringar i utrustning och processer.",
+    "purpose": "Att få till investeringar som ger en mer effektiv energianvändning och stärker elsystemet – genom ökad anslutningskapacitet, stärkt leveranssäkerhet eller minskad sårbarhet.",
+    "target": "Företag vars genomsnittliga årliga energianvändning de senaste tre åren överstiger 2,78 GWh. Åtgärden ska genomföras av det företag som använder energin.",
+    "sectors": "Främst energiintensiv industri och produktion.",
+    "costs": "Till exempel energieffektivisering av produktionsutrustning och processer, maskin- och teknikbyten, energioptimering och åtgärder för att ta tillvara spillvärme (värmeåtervinning). Investeringar i byggnader och anläggningar som eldas med fossila bränslen omfattas inte.",
+    "amount": "Stödnivåer och hur stödberättigande kostnader beräknas framgår av Energimyndighetens fullständiga utlysningstext. Totalt cirka 1 miljard kronor fördelas inom Kraftlyftets stöd för effektiv energianvändning.",
+    "coFunding": "Företaget finansierar den del som inte täcks av stödet.",
+    "access": "Ansökan görs via Energimyndighetens Mina sidor.",
+    "period": "Öppnade 25 november 2026. Sista ansökningsdag 17 februari 2027 kl. 17.00. Projektet ska vara avslutat senast 31 december 2034.",
+    "geography": "Hela Sverige.",
+    "authority": "Energimyndigheten",
+    "href": "https://www.energimyndigheten.se/utlysningar/kraftlyftet-effektiv-energianvandning-investeringsstod/",
+    "themes": [
+      "Energieffektivisering",
+      "Värmeåtervinning",
+      "Produktionsutrustning"
+    ],
+    "basicRequirements": [
+      "Företagets genomsnittliga energianvändning ska överstiga 2,78 GWh per år.",
+      "Ansökan ska ha kommit in innan investeringen påbörjas – även bindande beställningar räknas som påbörjad investering.",
+      "Investeringen ska ge en mer effektiv energianvändning och nytta för energisystemet.",
+      "Byggnadsinvesteringar och fossileldade anläggningar omfattas inte."
+    ],
+    "detailSections": [
+      {
+        "title": "Mindre företag och energikartläggning",
+        "paragraphs": [
+          "För företag med lägre energianvändning finns inget motsvarande investeringsstöd i denna utlysning. Kommunernas energi- och klimatrådgivning erbjuder kostnadsfri, opartisk rådgivning. Vi hjälper gärna till att undersöka om andra stöd kan passa."
+        ]
+      }
+    ],
+    "applicationStatus": "open",
+    "applicationStatusNote": "Utlysningen är öppen till 17 februari 2027 kl. 17.00.",
+    "lastChecked": "2026-12-01"
+  },
+  {
+    "id": "mikrostod-region-varmland",
+    "name": "Mikrostöd",
+    "region": "Svenska stöd",
+    "category": "Regionala företagsstöd",
+    "fundingType": "Bidrag",
+    "filters": [
+      "Investering",
+      "Regionala stöd"
+    ],
+    "description": "Stöd för mindre investeringar i maskiner, inventarier eller externa konsulttjänster i små företag. Mikrostöd erbjuds av flera regioner och villkoren varierar mellan regionerna.",
+    "purpose": "Att hjälpa mindre företag att ta ett utvecklingssteg genom mindre investeringar.",
+    "target": "Små företag, ofta med färre än 5–10 anställda beroende på region. Företaget ska drivas med vinstsyfte.",
+    "sectors": "De flesta branscher. Jordbruk, fiske och vattenbruk, rörliga verksamheter (t.ex. entreprenad och åkerier) och företag med lokal marknad där stöd kan snedvrida konkurrensen (t.ex. restauranger, butiker, frisörer) får normalt inte stöd.",
+    "costs": "Mindre investeringar i maskiner, inventarier eller köp av externa konsulttjänster. Inte godkänt: lönekostnader, driftskostnader, eget arbete, datorer, mobiltelefoner och surfplattor, fordon och truckar, leasing, annonsering och marknadsföring samt abonnemang.",
+    "amount": "Stödnivån är ofta upp till 50 procent av godkända kostnader. Maxbelopp varierar mellan regionerna.",
+    "coFunding": "Företaget finansierar resterande del själv. Stödet betalas normalt ut i efterskott.",
+    "access": "Ansökan görs normalt digitalt i Min ansökan (minansokan.se).",
+    "period": "Ofta löpande ansökan – varierar mellan regionerna.",
+    "geography": "Finns i flera regioner. Vilka geografiska områden som omfattas varierar.",
+    "authority": "Regionen",
+    "applicationHref": "https://minansokan.se/ma2020client/#/home",
+    "themes": [
+      "Maskiner och inventarier",
+      "Konsulttjänster",
+      "Småföretag"
+    ],
+    "basicRequirements": [
+      "Företaget är ett litet företag och uppfyller regionens villkor för storlek och geografi.",
+      "Kostnaderna får inte vara beställda eller betalda innan ansökan kommit in.",
+      "Investeringen ska vara ett tydligt steg i företagets utveckling.",
+      "Ansökan behovsprövas."
+    ],
+    "applicationStatus": "open",
+    "applicationStatusNote": "Ansökan tas emot löpande.",
+    "href": "https://www.regionvarmland.se/"
+  },
+  {
+    "id": "regionalt-investeringsstod",
+    "href": "https://tillvaxtverket.se/tillvaxtverket/sokfinansiering/utlysningar/utlysningar/regionaltinvesteringsstod.3519.html",
+    "name": "Regionalt investeringsstöd",
+    "costs": "Materiella och immateriella tillgångar, t.ex. maskiner, produktionsutrustning, inventarier, byggnader och lokaler samt investeringar för expansion och utveckling.",
+    "access": "Ansökan görs via relevant region, normalt via Min ansökan. Större investeringar (över 25 miljoner kronor) hanteras av Tillväxtverket. Ansökan måste lämnas in innan investeringen påbörjas.",
+    "amount": "Upp till 40 procent av godkända investeringskostnader. Det är ett tak, inte en generell nivå – den faktiska stödnivån beror på företagets storlek, region, investering och tillämpliga regler.",
+    "region": "Svenska stöd",
+    "target": "Företag som planerar tillväxtinriktade investeringar och uppfyller villkoren för regionalt investeringsstöd.",
+    "themes": [
+      "Investeringar och expansion",
+      "Maskiner och utrustning",
+      "Lokaler och fastigheter"
+    ],
+    "sectors": "Industri, tillverkning, produktion, tjänsteföretag och andra verksamheter som uppfyller stödvillkoren.",
+    "partners": "Inget generellt krav på samarbetspartner.",
+    "authority": "Tillväxtverket eller regionen",
+    "coFunding": "Företaget finansierar resterande del av investeringen.",
+    "geography": "Utvalda geografiska stödområden i Sverige. Företagets geografiska placering är avgörande – stöd kan inte sökas i alla delar av Sverige.",
+    "description": "Ekonomiskt stöd till företag som vill göra större investeringar för att expandera, öka produktionskapaciteten eller skapa tillväxt i regionala stödområden.",
+    "fundingType": "Bidrag",
+    "filters": [
+      "Investering",
+      "Regionala stöd"
+    ],
+    "detailSections": [
+      {
+        "note": "Bedömningen nedan bygger på generella krav i svenska förordningar, EU:s statsstödsregler och myndigheternas villkor. Den slutliga prövningen sker alltid mot den specifika utlysningen.",
+        "title": "Om regionalt investeringsstöd",
+        "paragraphs": [
+          "Den centrala svenska förordningen är förordning (2022:1467) om statligt stöd till regionala investeringar. Här finns mycket tydliga lagregler.",
+          "Det här är ett av de mer konkreta stöden för företag som planerar en större investering. Stödet kan ges för materiella och immateriella tillgångar, men investeringen ska vara tillväxtinriktad och bidra till regional utveckling."
+        ]
+      },
+      {
+        "items": [
+          "Företaget måste ligga inom ett område där stödet kan lämnas.",
+          "Investeringen ska bidra till företagets utveckling.",
+          "Investeringen ska ha regional betydelse.",
+          "Investeringen måste normalt vara tillräckligt stor för att motivera stödet.",
+          "Företaget måste kunna finansiera sin del.",
+          "Investeringen får normalt inte ha påbörjats innan ansökan.",
+          "Kostnaderna måste vara stödberättigade.",
+          "Företaget ska uppfylla gällande regler om bland annat statligt stöd."
+        ],
+        "title": "Viktiga krav",
+        "paragraphs": [
+          "Stödnivån kan vara upp till 40 procent, men den faktiska nivån bedöms individuellt. För investeringar över 25 miljoner kronor hanteras ansökan av Tillväxtverket, övriga hanteras regionalt."
+        ]
+      },
+      {
+        "title": "Exempel på investeringar",
+        "items": [
+          "Maskiner",
+          "Produktionsutrustning",
+          "Byggnader",
+          "Utbyggnad av verksamhet",
+          "Expansion",
+          "Ökad produktionskapacitet",
+          "Materiella och immateriella tillgångar"
+        ]
+      },
+      {
+        "items": [
+          "Att företaget omfattas av stödreglerna.",
+          "Att investeringen ligger inom ett godkänt stödområde.",
+          "Att ansökan görs innan åtgärden påbörjas.",
+          "Att löner och andra anställningsförmåner följer kollektivavtal eller är likvärdiga.",
+          "Att investeringen uppfyller de särskilda reglerna.",
+          "Att verksamheten bedöms ha betydelse för näringslivets utveckling eller särskild betydelse för regional utveckling.",
+          "Att verksamheten bedöms kunna uppnå lönsamhet.",
+          "Att investeringen kan bidra till varaktig sysselsättning."
+        ],
+        "title": "Grundkrav"
+      },
+      {
+        "items": [
+          "Företaget är ett litet eller medelstort företag.",
+          "Investeringen avser exempelvis byggnader, anläggningar, maskiner eller inventarier.",
+          "Verksamheten bedöms kunna uppnå lönsamhet.",
+          "Investeringen kan skapa eller behålla varaktig sysselsättning.",
+          "Företaget har inga skulder för svenska skatter eller avgifter hos Kronofogden.",
+          "Företaget är inte i likvidation eller konkurs."
+        ],
+        "title": "Särskilt investeringsstöd till små och medelstora företag"
+      },
+      {
+        "title": "Att tänka på",
+        "paragraphs": [
+          "Det räcker inte att säga ”vi vill köpa en ny maskin”. Företaget måste kunna visa varför investeringen är regionalt betydelsefull och hur verksamheten ska bli lönsam och långsiktigt hållbar. Maximala stödnivåer varierar med geografiskt område och företagets storlek."
+        ]
+      },
+      {
+        "note": "Köp inte utrustningen, skriv inte avtal och börja inte genomföra projektet innan du har kontrollerat stödets regler. Många företagsstöd får inte lämnas till åtgärder som redan har påbörjats.",
+        "title": "Det viktigaste kravet att känna till"
+      }
+    ],
+    "applicationHref": "https://www.minansokan.se/",
+    "applicationStatus": "varies",
+    "basicRequirements": [
+      "Investeringen ska vara tillväxtinriktad.",
+      "Den ska bidra till hållbar utveckling.",
+      "Verksamheten ska bedömas ha förutsättningar att bli lönsam och varaktig.",
+      "Ansökan ska lämnas in innan investeringen påbörjas.",
+      "Investeringen ska genomföras inom den tidsperiod som anges i beslutet."
+    ],
+    "applicationStatusNote": "Villkor, ansökningsvägar och ansökningsperioder varierar. Den slutliga prövningen sker mot den specifika utlysningen.",
+    "category": "Investeringar och expansion",
+    "purpose": "Att främja investeringar, tillväxt, konkurrenskraft och hållbar utveckling i godkända stödområden.",
+    "period": "Enligt Tillväxtverkets och regionens aktuella utlysning.",
+    "lastChecked": "2026-11-21"
+  },
+  {
+    "id": "transportbidrag",
+    "name": "Transportbidrag",
+    "region": "Svenska stöd",
+    "category": "Regionala företagsstöd",
+    "fundingType": "Bidrag",
+    "filters": [
+      "Regionala stöd",
+      "Transport"
+    ],
+    "description": "Stöd till tillverkande företag i norra Sverige för att kompensera höga transportkostnader.",
+    "purpose": "Att minska de kostnadsnackdelar som företag i norra Sverige har till följd av långa transportavstånd och därigenom stärka företagens konkurrenskraft.",
+    "target": "Tillverkande företag med produktionsverksamhet i Norrbottens, Västerbottens, Jämtlands eller Västernorrlands län.",
+    "sectors": "Tillverkande företag.",
+    "costs": "Uttransporter: transport av färdigbearbetade varor och produkter från något av de fyra nordligaste länen. Intransporter: transport av råvaror och halvfabrikat till företag inom vissa godkända näringsgrenar, där materialet ska genomgå betydande bearbetning.",
+    "amount": "5–40 procent av godkända transportkostnader. Den exakta stödnivån beror på var företagets produktionsställe är beläget. Maximalt bidrag är 15 miljoner kronor per kalenderår och produktionsställe. Bidragsnivåerna för uttransporter har justerats för transporter utförda från och med den 1 juli 2026.",
+    "coFunding": "Företaget bär den del av transportkostnaden som inte täcks av bidraget.",
+    "access": "Ansökan lämnas digitalt via Tillväxtverkets tjänst Min ansökan.",
+    "period": "Ansökan görs två gånger per år. Transporter januari–juni: senast 30 september samma år. Transporter juli–december: senast 31 mars följande år.",
+    "geography": "Norrbottens, Västerbottens, Jämtlands och Västernorrlands län.",
+    "authority": "Tillväxtverket",
+    "href": "https://tillvaxtverket.se/tillvaxtverket/sokfinansiering/utlysningar/utlysningar/transportbidrag.3521.html",
+    "applicationHref": "https://www.minansokan.se/",
+    "themes": [
+      "Transporter",
+      "Norra Sverige",
+      "Tillverkande företag"
+    ],
+    "basicRequirements": [
+      "Transportsträckan ska överstiga 401 kilometer.",
+      "Transporten ska ske med järnväg, yrkesmässig vägtrafik eller sjötransport.",
+      "Fraktkostnaden ska vara skälig och baserad på vikt och avstånd.",
+      "Fraktfakturan ska vara ställd till det företag som ansöker.",
+      "Endast godkända transportkostnader omfattas av stödet."
+    ],
+    "detailSections": [
+      {
+        "title": "Om transportbidraget",
+        "paragraphs": [
+          "Transportbidraget är ett statligt stöd som administreras av Tillväxtverket. Syftet är att minska de kostnadsnackdelar som företag i norra Sverige har till följd av långa transportavstånd och därigenom stärka företagens konkurrenskraft.",
+          "Tillväxtverket ansvarar för stödet och fattar beslut om ansökningarna."
+        ],
+        "note": "Informationen är vägledande. Aktuella villkor, bidragsnivåer och myndighetens bedömning avgör om företaget kan beviljas stöd."
+      }
+    ],
+    "applicationStatus": "varies",
+    "applicationStatusNote": "Ansökan görs två gånger per år: senast 30 september för transporter januari–juni och senast 31 mars för transporter juli–december.",
+    "lastChecked": "2026-12-03"
+  },
+  {
+    "id": "tillvaxtstod",
+    "name": "Tillväxtstöd",
+    "region": "Svenska stöd",
+    "fundingType": "Ekonomiskt stöd",
+    "category": "Investeringar och expansion",
+    "filters": [
+      "Investering",
+      "Regionala stöd"
+    ],
+    "description": "Ekonomiskt stöd till företag som vill investera, expandera, utveckla verksamheten eller skapa tillväxt.",
+    "target": "Små och medelstora företag som planerar investeringar eller andra tillväxtinsatser.",
+    "sectors": "Kan omfatta exempelvis industri, tillverkning, tjänsteföretag, besöksnäring och andra verksamheter beroende på regionala villkor.",
+    "amount": "Belopp och stödnivå bedöms individuellt och varierar beroende på stödform, region, investering och företagets förutsättningar.",
+    "coFunding": "Företaget behöver vanligtvis finansiera den del av investeringen som inte täcks av stödet.",
+    "partners": "Normalt inget krav på extern projektpartner vid individuella företagsstöd.",
+    "geography": "Regionala villkor gäller. Stöd kan vara begränsat till vissa geografiska områden.",
+    "access": "Ansökan hanteras av relevant region, länsstyrelse eller myndighet beroende på stödform.",
+    "authority": "Region, länsstyrelse eller ansvarig myndighet beroende på stödform",
+    "basicRequirements": [
+      "Tillväxtstöd är ett samlingsbegrepp och inte ett enda stöd med en enhetlig stödnivå.",
+      "Villkoren måste kontrolleras för den aktuella stödformen.",
+      "Välj en konkret stödform eller utlysning och kontrollera målgrupp, villkor och godkända kostnader."
+    ],
+    "applicationStatus": "varies",
+    "applicationStatusNote": "Tillväxtstöd är ett samlingsbegrepp. Villkoren måste kontrolleras för den aktuella stödformen.",
+    "lastChecked": "2026-11-21",
+    "href": "https://tillvaxtverket.se/"
+  },
+  {
+    "id": "digitaliseringsstod",
+    "name": "Digitaliseringsstöd – regionala digitaliseringscheckar",
+    "region": "Svenska stöd",
+    "description": "Ekonomiskt stöd till företag som vill investera i digitalisering, ny teknik, automatisering och effektivare arbetsprocesser. Regler och stödformer skiljer sig mellan regionerna.",
+    "themes": [
+      "Digitala verksamhetssystem",
+      "Automatisering",
+      "Digital produktion",
+      "E-handel",
+      "Digital administration",
+      "Effektivare lager- och kundhantering"
+    ],
+    "costs": "Exempel: digitalisering av interna processer, automatisering, AI och avancerad digital teknik, digitala beslutsstöd, effektivare arbetsflöden, digitalisering av produktion, dataanalys, cybersäkerhet och externa konsultinsatser för digital transformation.",
+    "authority": "Regionen (exempel: Västra Götalandsregionen)",
+    "href": "https://www.vgregion.se/regional-utveckling/omraden/naringsliv/foretagsfinansiering/digitaliseringscheck/",
+    "category": "Digitalisering · Regionala företagsstöd",
+    "filters": [
+      "Digitalisering",
+      "Regionala stöd"
+    ],
+    "purpose": "Att hjälpa företag att digitalisera processer, produktion och verksamhet.",
+    "target": "Små och medelstora företag som vill modernisera eller utveckla sin verksamhet med digitala lösningar. Exempel (Västra Götaland): etablerade små och medelstora företag med minst två helårsanställda och 3 miljoner kronor i nettoomsättning; företag med 10–49 anställda prioriteras.",
+    "sectors": "Exempelvis industri, tillverkning, handel, tjänsteföretag och andra verksamheter med digitaliseringsbehov.",
+    "amount": "Varierar beroende på regional stödform och aktuell utlysning. Stödet kan beräknas som en andel av godkända investeringskostnader. Exempel Västra Götalandsregionens digitaliseringscheck: högst 250 000 kronor och högst 50 procent av godkända kostnader; minsta ansökta belopp 50 000 kronor (projektbudget normalt minst 100 000 kronor).",
+    "coFunding": "Egen finansiering krävs vanligtvis för den del som inte täcks av stödet. Exempel Västra Götaland: företaget finansierar minst hälften av godkända kostnader.",
+    "partners": "Partner kan krävas vid vissa projektstöd men är inte ett generellt krav vid individuella företagsstöd.",
+    "geography": "Varierar beroende på region och aktuell utlysning. Exemplet gäller endast Västra Götaland.",
+    "basicRequirements": [
+      "Företaget ska uppfylla villkoren i det regionala programmet.",
+      "I Västra Götaland lämnas stöd för externa konsultinsatser."
+    ],
+    "detailSections": [
+      {
+        "title": "Exempel på investeringar",
+        "items": [
+          "Digitala affärssystem",
+          "Automatisering",
+          "AI-lösningar",
+          "Digital produktion",
+          "E-handel",
+          "IT-system",
+          "Digital kund- och orderhantering",
+          "Effektivisering av arbetsprocesser"
+        ],
+        "note": "En vanlig dator eller standardprogramvara är inte automatiskt stödberättigad. Investeringen måste uppfylla villkoren för det aktuella stödet."
+      },
+      {
+        "title": "Vad omfattas normalt inte? (Västra Götalandsregionen)",
+        "items": [
+          "Vanliga programvaruköp",
+          "Licenser",
+          "Köp av befintliga lösningar",
+          "Löpande drift",
+          "Vanlig hemsideproduktion",
+          "E-handelsplattformar",
+          "Marknadsföring",
+          "Löpande affärsutveckling",
+          "Utbildningar"
+        ],
+        "note": "Andra regioner kan ha andra regler och stödformer."
+      }
+    ],
+    "period": "Enligt respektive regions program.",
+    "access": "Ansökan kan hanteras av regionen eller regionala utvecklingsaktörer, via respektive regions ansökningssystem.",
+    "applicationStatus": "varies",
+    "lastChecked": "2026-11-21"
+  },
+  {
+    "id": "investeringsstod-till-kommersiell-service",
+    "name": "Investeringsstöd till kommersiell service",
+    "region": "Svenska stöd",
+    "description": "Ekonomiskt investeringsstöd som ska bevara och utveckla grundläggande kommersiell service på landsbygden.",
+    "themes": [
+      "Utveckling och modernisering av butiker",
+      "Investeringar i butiksutrustning",
+      "Kylar och frysar",
+      "Drivmedelsanläggningar",
+      "Förbättrad tillgänglighet till kommersiell service"
+    ],
+    "costs": "Inköp, nybyggnation, ombyggnation, tillbyggnation, större reparationer av lokaler, inredning, utrustning, kompetensinsatser, åtgärdsprogram för lönsamhet och service, investeringar som kompletterar serviceutbudet och investeringar som krävs enligt lag eller förordning.",
+    "authority": "Tillväxtverket och respektive region",
+    "href": "https://tillvaxtverket.se/tillvaxtverket/sokfinansiering/omvaraolikastod/stodforserviceutveckling/investeringsstod.3540.html",
+    "category": "Landsbygd och kommersiell service",
+    "filters": [
+      "Kommersiell service",
+      "Investering",
+      "Regionala stöd"
+    ],
+    "purpose": "Att behålla och utveckla lokal service i landsbygder, särskilt dagligvaror och drivmedel.",
+    "target": "Dagligvarubutiker, drivmedelsstationer och vissa serviceverksamheter i områden där kommersiell service är viktig för lokalbefolkningen. Fastighetsägare kan i vissa fall vara aktuella om särskilda skäl finns.",
+    "sectors": "Dagligvaruhandel, drivmedelsstationer och vissa kommersiella serviceverksamheter på landsbygden.",
+    "amount": "Upp till 50 procent av godkända investeringskostnader för vissa investeringar. Upp till 85 procent för vissa särskilda insatser, exempelvis vissa kompetensinsatser eller åtgärder med särskilda villkor – inte en generell nivå.",
+    "coFunding": "Företaget finansierar resterande del av investeringen.",
+    "partners": "Inget generellt krav på samarbetspartner.",
+    "basicRequirements": [
+      "Regionala prioriteringar påverkar vilka insatser som beviljas."
+    ],
+    "geography": "Landsbygdsområden där verksamheten bidrar till grundläggande kommersiell service. Regionala villkor och prioriteringar gäller.",
+    "access": "Ansökan hanteras av regionen där företaget bedriver verksamhet.",
+    "detailSections": [
+      {
+        "title": "Exempel på investeringar",
+        "items": [
+          "Renovering och ombyggnad av butik",
+          "Butiksutrustning",
+          "Kyl- och fryssystem",
+          "Kassasystem",
+          "Drivmedelsanläggningar",
+          "Förbättring av lokal service",
+          "Investeringar för att utveckla serviceutbudet"
+        ],
+        "note": "Verksamheten och den geografiska placeringen måste uppfylla villkoren för stödet."
+      }
+    ],
+    "period": "Enligt respektive region.",
+    "applicationStatus": "varies",
+    "lastChecked": "2026-11-21"
+  },
+  {
+    "id": "gardsstod",
+    "href": "https://jordbruksverket.se/stod",
+    "name": "Gårdsstöd",
+    "costs": "Stödberättigad mark, djur, grödor, produktionsmetoder och miljöåtgärder enligt respektive stödvillkor.",
+    "access": "SAM Internet / Jordbruksverket.",
+    "amount": "Belopp, perioder och villkor publiceras för respektive stödform.",
+    "region": "Svenska stöd",
+    "target": "Jordbrukare och företag inom jordbruk.",
+    "themes": [
+      "Jordbruk och landsbygdsutveckling",
+      "Investeringar och expansion"
+    ],
+    "sectors": "Jordbruksverksamhet och produktion som omfattas av aktuella stödvillkor.",
+    "partners": "Eventuella samarbetskrav varierar mellan stödformer.",
+    "authority": "Jordbruksverket",
+    "coFunding": "Krav på egen finansiering varierar mellan stödformer.",
+    "geography": "Stödberättigad mark, djur och geografiskt område avgörs av respektive stödform.",
+    "description": "Gårdsstöd regleras genom EU:s jordbrukspolitik och Jordbruksverkets villkor. För gårdsstöd 2026 måste man exempelvis vara aktiv jordbrukare.",
+    "fundingType": "Bidrag",
+    "filters": [
+      "Jordbruk"
+    ],
+    "detailSections": [
+      {
+        "note": "Bedömningen nedan bygger på generella krav i svenska förordningar, EU:s statsstödsregler och myndigheternas villkor. Den slutliga prövningen sker alltid mot den specifika utlysningen.",
+        "title": "Om gårdsstöd",
+        "paragraphs": [
+          "Här finns mer konkreta krav eftersom stöden regleras genom EU:s jordbrukspolitik och svenska regler. För gårdsstöd 2026 måste man exempelvis vara aktiv jordbrukare. Jordbruksverket anger bland annat kriterier som mer än 36 hektar jordbruksmark, mer än 50 djurenheter eller vissa nivåer av tidigare eller beräknade direktstöd."
+        ]
+      },
+      {
+        "items": [
+          "Du måste bedriva jordbruksverksamhet.",
+          "Du måste uppfylla kraven för aktiv jordbrukare.",
+          "Marken måste vara stödberättigad.",
+          "Du måste uppfylla aktuella skötsel- och miljövillkor.",
+          "För vissa stöd krävs exempelvis särskilda grödor, djur, produktionsmetoder eller miljöåtgärder.",
+          "Det finns särskilda krav för exempelvis ekologisk produktion och djurvälfärdsersättningar."
+        ],
+        "title": "Vanliga krav"
+      },
+      {
+        "title": "Ansökan",
+        "paragraphs": [
+          "Jordbrukarstöden söks normalt årligen via SAM Internet. För 2026 var perioden 5 februari–9 april. Efter sista dagen minskar stödet normalt med 1 procent per arbetsdag; efter 4 maj betalas gårdsstöd inte ut för året."
+        ]
+      },
+      {
+        "items": [
+          "Minst 4 hektar jordbruksmark i ansökan.",
+          "Sökanden har rätt att använda marken.",
+          "Sökanden ansvarar för driften och förvaltningen.",
+          "Marken redovisas i SAM-ansökan.",
+          "Marken uppfyller definitionen av jordbruksmark.",
+          "Varje skifte är normalt minst 0,1 hektar.",
+          "Marken sköts enligt reglerna.",
+          "Ansökan lämnas in korrekt och i tid.",
+          "Grundvillkoren följs."
+        ],
+        "title": "Gårdsstöd – exempel på krav"
+      },
+      {
+        "items": [
+          "Rätt typ av jordbruksverksamhet.",
+          "Rätt geografiskt område.",
+          "Tillräcklig areal.",
+          "Rätt att bruka marken.",
+          "Rätt gröda eller djurproduktion.",
+          "Rätt skötsel.",
+          "SAM-ansökan.",
+          "Grundvillkor uppfyllda.",
+          "Dokumentation finns.",
+          "Kontroller kan genomföras."
+        ],
+        "title": "Kontrollpunkter"
+      },
+      {
+        "note": "Köp inte utrustningen, skriv inte avtal och börja inte genomföra projektet innan du har kontrollerat stödets regler. Många företagsstöd får inte lämnas till åtgärder som redan har påbörjats.",
+        "title": "Det viktigaste kravet att känna till"
+      }
+    ],
+    "applicationStatus": "varies",
+    "basicRequirements": [
+      "Aktiv jordbrukare, stödberättigad mark eller djur och övriga stödvillkor."
+    ],
+    "applicationStatusNote": "Jordbrukarstöd söks normalt årligen. För 2026 var ansökningsperioden 5 februari–9 april; kontrollera datum för kommande stödår.",
+    "category": "Jordbruk och livsmedelsproduktion"
+  },
+  {
+    "id": "stod-till-unga-jordbrukare",
+    "name": "Stöd till unga jordbrukare",
+    "region": "Svenska stöd",
+    "description": "Årligt jordbruksstöd för att underlätta etablering och generationsväxling inom jordbruket.",
+    "themes": [
+      "Ekonomiskt stöd per hektar",
+      "Möjlighet att utveckla ett befintligt lantbruk",
+      "Stöd för generationsskiften och föryngring inom lantbruket"
+    ],
+    "costs": "Stöd per hektar jordbruksmark som även berättigar till gårdsstöd.",
+    "authority": "Jordbruksverket",
+    "href": "https://jordbruksverket.se/stod/jordbruk-tradgard-och-rennaring/nystartade-foretag-och-unga-jordbrukare/stod-till-unga-jordbrukare",
+    "category": "Jordbruk och livsmedelsproduktion",
+    "filters": [
+      "Jordbruk"
+    ],
+    "purpose": "Att hjälpa unga jordbrukare i gång och bidra till fortsatt svensk jordbruksproduktion.",
+    "target": "Jordbrukare som är högst 40 år, personer som etablerat jordbruksföretag för första gången inom den tidsperiod som stödet tillåter, och företag som uppfyller kraven på aktiv jordbrukare.",
+    "sectors": "Jordbruk, växtodling, djurhållning och jordbruksproduktion.",
+    "amount": "90,23 euro per hektar enligt 2026 års nivå, för maximalt 200 hektar.",
+    "coFunding": "Ingen traditionell medfinansiering krävs eftersom stödet är ett arealbaserat jordbruksstöd.",
+    "partners": "Inget krav på partner.",
+    "geography": "Sverige.",
+    "basicRequirements": [
+      "Högst 40 år det första året stödet söks.",
+      "Jordbruksföretaget ska uppfylla etableringskraven.",
+      "Företaget ska uppfylla kraven på aktiv jordbrukare.",
+      "Maximalt 200 hektar kan ligga till grund för stödet."
+    ],
+    "detailSections": [
+      {
+        "title": "Räkneexempel",
+        "paragraphs": [
+          "200 hektar × 90,23 euro = 18 046 euro per år."
+        ]
+      }
+    ],
+    "access": "Ansökan görs via SAM Internet hos Jordbruksverket.",
+    "period": "Årlig ansökan via SAM. Stödet kan som längst lämnas till och med 2027 enligt nuvarande regler.",
+    "applicationStatus": "varies",
+    "lastChecked": "2026-11-21"
+  },
+  {
+    "id": "notkreatursstod",
+    "name": "Nötkreatursstöd",
+    "region": "Svenska stöd",
+    "description": "Årligt jordbruksstöd baserat på stödberättigade nötkreatur som hålls på jordbruksföretaget.",
+    "themes": [
+      "Lantbruksföretag med nötkreatur",
+      "Nötköttsproduktion",
+      "Mjölkproduktion"
+    ],
+    "costs": "Nötkreatur över ett år. Stödet beräknas på antal stödberättigade djur och hur länge de funnits i verksamheten under räkningsperioden.",
+    "authority": "Jordbruksverket",
+    "href": "https://jordbruksverket.se/stod/jordbruk-tradgard-och-rennaring/djur/notkreatursstod",
+    "category": "Jordbruk och livsmedelsproduktion",
+    "filters": [
+      "Jordbruk"
+    ],
+    "purpose": "Att stärka lönsamheten inom svensk mjölk- och köttproduktion och bidra till livsmedelsförsörjningen.",
+    "target": "Jordbrukare som bedriver verksamhet med nötkreatur.",
+    "sectors": "Nötköttsproduktion, mjölkproduktion och nötkreaturshållning.",
+    "amount": "93,80 euro per djurenhet enligt 2026 års nivå. Beloppet baseras på antalet stödberättigade djurenheter.",
+    "coFunding": "Ingen traditionell medfinansiering krävs.",
+    "partners": "Inget krav på partner.",
+    "geography": "Sverige.",
+    "basicRequirements": [
+      "Djuren ska uppfylla regler för märkning och registrering.",
+      "Uppgifter ska rapporteras korrekt.",
+      "Djuren måste uppfylla kraven för stödberättigande.",
+      "Beräkningen baseras på stödberättigade djur och djurenheter.",
+      "Företaget ska uppfylla villkoren för aktiv jordbrukare."
+    ],
+    "detailSections": [
+      {
+        "title": "Exempel på djurenheter",
+        "items": [
+          "Nötkreatur över 2 år: 1,00 djurenhet.",
+          "Ungnöt 6 månader–2 år: 0,60 djurenheter."
+        ]
+      },
+      {
+        "title": "Räkneexempel",
+        "paragraphs": [
+          "10 djurenheter × 93,80 euro = 938 euro."
+        ]
+      }
+    ],
+    "access": "Ansökan görs via SAM Internet hos Jordbruksverket.",
+    "period": "Räkningsperiod för 2026: 1 augusti 2025 – 31 juli 2026. Ansökan görs i SAM.",
+    "applicationStatus": "varies",
+    "lastChecked": "2026-11-21"
+  },
+  {
+    "id": "investeringsstod-for-jordbruk",
+    "name": "Investeringsstöd för ökad konkurrenskraft (jordbruk, trädgård, rennäring)",
+    "region": "Svenska stöd",
+    "category": "Jordbruk och livsmedelsproduktion",
+    "fundingType": "Investeringsstöd",
+    "filters": [
+      "Jordbruk",
+      "Investering"
+    ],
+    "description": "Investeringsbidrag för företag inom jordbruk, trädgård och rennäring som vill utveckla, effektivisera eller modernisera sin produktion.",
+    "target": "Jordbruksföretag, trädgårdsföretag och företag inom rennäring.",
+    "sectors": "Växtodling, djurhållning, trädgårdsodling och rennäring.",
+    "costs": "Exempel: djurstallar, produktionsbyggnader, växthus, maskiner, gödselanläggningar, täckdikning, energi- och miljöinvesteringar, ny produktionsteknik och effektivisering av jordbruksverksamheten.",
+    "amount": "Grundnivå 30 procent. I vissa fall 40, 50 eller 80 procent, beroende på investering och sökandens förutsättningar. Minsta investering kan vara 200 000 kronor, med vissa undantag där gränsen är 100 000 kronor.",
+    "coFunding": "Företaget finansierar resterande del av investeringen.",
+    "partners": "Inget generellt krav på samarbetspartner.",
+    "geography": "Sverige. Stödnivåer och maximala belopp kan variera mellan regioner.",
+    "access": "Ansökan görs via Jordbruksverkets e-tjänst och handläggs av länsstyrelsen eller relevant myndighet.",
+    "authority": "Jordbruksverket och länsstyrelsen",
+    "href": "https://jordbruksverket.se/stod/jordbruk-tradgard-och-rennaring/investeringsstod-for-jordbruk-tradgard-och-rennaring/okad-konkurrenskraft",
+    "detailSections": [
+      {
+        "title": "Maximala stödbelopp enligt regionala förutsättningar",
+        "items": [
+          "Södra Sverige: 2 400 000 kronor.",
+          "Gävleborg, Dalarna och Värmland: 3 500 000 kronor.",
+          "Norrbotten, Västerbotten, Jämtland och Västernorrland: 4 700 000 kronor."
+        ]
+      },
+      {
+        "title": "Exempel på investeringar",
+        "items": [
+          "Djurstallar",
+          "Produktionsbyggnader",
+          "Växthus",
+          "Maskiner",
+          "Gödselanläggningar",
+          "Täckdikning",
+          "Energi- och miljöinvesteringar",
+          "Ny produktionsteknik",
+          "Effektivisering av jordbruksverksamheten"
+        ],
+        "note": "Stödnivån beror på investeringens typ, geografisk placering och företagets förutsättningar."
+      }
+    ],
+    "period": "Enligt Jordbruksverkets aktuella ansökningsomgångar.",
+    "applicationStatus": "varies",
+    "lastChecked": "2026-11-21"
+  },
+  {
+    "id": "jordbruk-diversifiering",
+    "name": "Investeringsstöd för diversifiering",
+    "region": "Svenska stöd",
+    "category": "Jordbruk och livsmedelsproduktion",
+    "fundingType": "Investeringsstöd",
+    "filters": [
+      "Jordbruk",
+      "Investering"
+    ],
+    "description": "För företag inom jordbruk, trädgård och rennäring som vill bredda verksamheten till andra områden.",
+    "costs": "Exempel: gårdsturism, besöksverksamhet, nya affärsområden, verksamhetsutveckling och nya kommersiella verksamheter.",
+    "amount": "Stödnivåerna varierar mellan stödformer, regioner och investeringstyper – ingen enskild procentsats gäller för alla jordbruksinvesteringar. Kontrollera nivån för aktuell stödform hos Jordbruksverket.",
+    "authority": "Jordbruksverket och länsstyrelsen",
+    "href": "https://jordbruksverket.se/stod/jordbruk-tradgard-och-rennaring/investeringsstod-for-jordbruk-tradgard-och-rennaring",
+    "period": "Enligt Jordbruksverkets aktuella ansökningsomgångar.",
+    "applicationStatus": "varies",
+    "lastChecked": "2026-11-20"
+  },
+  {
+    "id": "foradling-jordbruksprodukter",
+    "name": "Förädling av jordbruksprodukter till livsmedel",
+    "region": "Svenska stöd",
+    "category": "Jordbruk och livsmedelsproduktion",
+    "fundingType": "Investeringsstöd",
+    "filters": [
+      "Jordbruk",
+      "Investering"
+    ],
+    "description": "För investeringar i livsmedelsförädling som utvecklar verksamheten och skapar tillväxt och sysselsättning.",
+    "costs": "Exempel: förädling av jordbruks-, trädgårds- och renprodukter, livsmedelsproduktion samt utrustning och lokaler för förädling.",
+    "amount": "Stödnivåerna varierar mellan stödformer, regioner och investeringstyper – ingen enskild procentsats gäller för alla jordbruksinvesteringar. Kontrollera nivån för aktuell stödform hos Jordbruksverket.",
+    "authority": "Jordbruksverket och länsstyrelsen",
+    "href": "https://jordbruksverket.se/stod/livsmedel/foradling-av-jordbruksprodukter",
+    "period": "Enligt Jordbruksverkets aktuella ansökningsomgångar.",
+    "applicationStatus": "varies",
+    "lastChecked": "2026-11-20"
+  },
+  {
+    "id": "innovationsstod-vinnova",
+    "href": "https://www.vinnova.se/sok-finansiering/",
+    "name": "Innovationsstöd från Vinnova",
+    "costs": "Innovation, produktutveckling, testning, verifiering, marknadsvalidering, nya tekniska lösningar, hållbar innovation, innovativa affärsmodeller och projekt för att validera en idé.",
+    "amount": "Varierar beroende på utlysning. Vissa utlysningar kan erbjuda upp till 1 000 000 kronor per projekt och stödnivåer på upp till 70 procent.",
+    "region": "Svenska stöd",
+    "target": "Startupföretag, små och medelstora företag, innovativa företag och företag som bedriver utvecklings- eller innovationsprojekt.",
+    "themes": [
+      "Forskning och innovation",
+      "Digitalisering och AI"
+    ],
+    "sectors": "Teknik, industri, digitalisering, energi, hållbarhet, medicinteknik, produktutveckling samt forskning och utveckling.",
+    "partners": "Partner kan krävas i vissa projekt och utlysningar. Andra stöd kan sökas av ett enskilt företag.",
+    "authority": "Vinnova",
+    "coFunding": "Medfinansiering krävs normalt och varierar beroende på utlysning.",
+    "description": "Projektfinansiering för företag som utvecklar, testar, verifierar eller kommersialiserar nya innovativa produkter, tjänster, tekniker eller lösningar.",
+    "fundingType": "Bidrag",
+    "filters": [
+      "Innovation"
+    ],
+    "basicRequirements": [
+      "Projektet ska svara mot en aktuell Vinnova-utlysning och tydligt beskriva nyhetsvärde och nytta.",
+      "Sökanden måste uppfylla utlysningens krav på organisation och företagsstorlek.",
+      "Budget, projektplan och eventuella samarbetspartner ska följa utlysningens villkor.",
+      "Kontrollera regler för statsstöd och medfinansiering innan ansökan."
+    ],
+    "detailSections": [
+      {
+        "title": "Exempel på projekt",
+        "items": [
+          "Utveckling av innovativa produkter",
+          "Test och demonstration",
+          "Teknisk verifiering",
+          "Digitala innovationer",
+          "Hållbara lösningar",
+          "Forskning och utveckling",
+          "Kommersialisering av nya lösningar"
+        ],
+        "note": "Vinnova har olika utlysningar med separata krav, ansökningsperioder, stödnivåer och finansieringsvillkor. Företaget måste uppfylla villkoren för den specifika utlysningen."
+      }
+    ],
+    "category": "Innovation och produktutveckling",
+    "purpose": "Att främja innovationer som skapar nytta och stärker konkurrenskraften.",
+    "geography": "Svenska företag och organisationer. Vissa utlysningar kan inkludera internationella samarbeten.",
+    "access": "Ansökan görs via Vinnovas ansökningsportal.",
+    "period": "Utlysningsbaserat – se Vinnovas aktuella utlysningar.",
+    "applicationStatus": "varies",
+    "lastChecked": "2026-11-21"
+  },
+  {
+    "id": "vinnova-innovativa-startups-2026",
+    "name": "Innovativa Startups 2026 (Vinnova)",
+    "region": "Svenska stöd",
+    "category": "Innovation och produktutveckling",
+    "fundingType": "Bidrag – tidsbegränsad utlysning",
+    "filters": [
+      "Innovation"
+    ],
+    "description": "Tidsbegränsad utlysning från Vinnova för unga innovativa företag – inte ett permanent stöd.",
+    "purpose": "Att stödja startups med innovationshöjd och potential på en internationell marknad.",
+    "target": "Svenska aktiebolag, högst 10 år gamla, högst 10 anställda och högst 10 miljoner kronor i nettoomsättning eller balansomslutning.",
+    "amount": "Högst 500 000 kronor.",
+    "authority": "Vinnova",
+    "href": "https://www.vinnova.se/e/innovativa-startups/innovativa-startups-2026/",
+    "basicRequirements": [
+      "Svenskt aktiebolag, högst 10 år gammalt.",
+      "Högst 10 anställda.",
+      "Högst 10 miljoner kronor i nettoomsättning eller balansomslutning.",
+      "Ingen vinstutdelning det senaste räkenskapsåret.",
+      "Innovationshöjd och potential på en internationell marknad.",
+      "Hållbar affärsmodell."
+    ],
+    "period": "Öppnade 12 oktober 2026. Sista ansökningsdag 12 januari 2027 kl. 14.00. Beslut och tidigaste projektstart 23 mars 2027; projektet ska starta senast 30 mars 2027.",
+    "applicationStatus": "open",
+    "applicationStatusNote": "Tidsbegränsad utlysning.",
+    "lastChecked": "2026-11-20"
+  },
+  {
+    "region": "EU-stöd",
+    "fundingType": "Bidrag",
+    "applicationStatus": "varies",
+    "lastChecked": "11 november 2026",
+    "id": "cascade-funding",
+    "name": "Cascade Funding",
+    "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/",
+    "category": "EU-bidrag",
+    "themes": [
+      "Investeringar och expansion",
+      "Forskning och innovation"
+    ],
+    "description": "EU-finansierade projekt vidarefördelar mindre bidrag till företag genom egna öppna utlysningar. Det är ett sätt för småföretag att få tillgång till EU-medel med en enklare ansökan.",
+    "target": "Främst små och medelstora företag och startups i EU. Varje utlysning har egna målgrupper.",
+    "sectors": "Varierar mellan utlysningar, exempelvis digitalisering, innovation och produktutveckling.",
+    "costs": "Pilotprojekt, digitala lösningar, test av ny teknik och innovationsprojekt inom utlysningens tema.",
+    "amount": "Ofta upp till 60 000 euro per företag enligt EU:s regler för vidarefördelning; belopp och stödnivå anges i varje utlysning.",
+    "coFunding": "Varierar mellan utlysningar. Kontrolleras mot aktuell utlysning.",
+    "partners": "Normalt inte – de flesta utlysningar kan sökas av ett enskilt företag.",
+    "access": "Ansökan lämnas direkt till det EU-projekt som publicerar utlysningen.",
+    "geography": "Företaget ska vara etablerat i ett av programmets deltagarländer.",
+    "authority": "Europeiska kommissionen och respektive EU-projekt som publicerar utlysningen",
+    "basicRequirements": [
+      "Företaget ska passa en öppen utlysning hos ett EU-projekt som vidarefördelar medel.",
+      "Företaget ska uppfylla utlysningens krav på land, företagsstorlek och tema.",
+      "Projektidén ska stämma med utlysningens tema."
+    ],
+    "applicationStatusNote": "Återkommande utlysning. Att programmet finns innebär inte att det finns en öppen ansökningsomgång – aktuell status kontrolleras mot respektive utlysning."
+  },
+  {
+    "region": "EU-stöd",
+    "fundingType": "Bidrag",
+    "applicationStatus": "varies",
+    "lastChecked": "11 november 2026",
+    "id": "eu-sme-fund",
+    "name": "EU SME Fund",
+    "href": "https://www.euipo.europa.eu/en/sme-corner/sme-fund/2026",
+    "category": "EU-bidrag",
+    "themes": [
+      "Forskning och innovation"
+    ],
+    "description": "SME Fund ger småföretag delvis ersättning för kostnader för att skydda sina immateriella rättigheter.",
+    "target": "Små och medelstora företag etablerade i EU enligt EU:s SME-definition.",
+    "sectors": "Alla branscher där företaget vill skydda varumärke, design eller patent.",
+    "costs": "Avgifter för varumärkes- och designskydd, patent och förhandsgranskning av immateriella tillgångar.",
+    "amount": "Ersättningsnivåer och maxbelopp fastställs årligen av EUIPO. Kontrolleras mot aktuell omgång.",
+    "coFunding": "Företaget betalar den del av avgifterna som inte ersätts.",
+    "partners": "Nej.",
+    "access": "Ansökan om ersättning lämnas till EUIPO innan ansökan om skydd lämnas in.",
+    "geography": "Företaget ska vara etablerat i ett EU-land.",
+    "authority": "EUIPO (Europeiska unionens immaterialrättsmyndighet)",
+    "basicRequirements": [
+      "Företaget ska uppfylla EU:s SME-definition.",
+      "Ansökan om ersättning lämnas in innan ansökan om skydd lämnas in.",
+      "Avgifterna ska avse en åtgärd som EU SME Fund omfattar."
+    ],
+    "applicationStatusNote": "Återkommande utlysning. Att programmet finns innebär inte att det finns en öppen ansökningsomgång – aktuell status kontrolleras mot respektive utlysning."
+  },
+  {
+    "id": "interreg",
+    "href": "https://interreg.eu/",
+    "name": "Interreg",
+    "costs": "Projektkostnader enligt det aktuella geografiska programmets regler.",
+    "access": "Vanligen projektpartner i ett internationellt konsortium; vissa företag kan vara projektägare enligt programreglerna.",
+    "amount": "Belopp och finansieringsandel varierar mellan program och utlysningar.",
+    "region": "EU-stöd",
+    "target": "Företag och organisationer som kan delta i ett projekt inom ett relevant Interreg-program.",
+    "themes": [
+      "Investeringar och expansion",
+      "Forskning och innovation",
+      "Kompetensutveckling",
+      "Energi och klimatomställning"
+    ],
+    "sectors": "Regional utveckling, innovation, miljö, klimat, turism och näringsliv.",
+    "category": "Regional utveckling och investeringar",
+    "partners": "Samarbete med aktörer i andra länder är normalt ett grundkrav.",
+    "authority": "Respektive Interreg-program och programsekretariat",
+    "coFunding": "Medfinansiering krävs normalt; nivå och form varierar.",
+    "geography": "Projektet och partnerna ska tillhöra det geografiska område som respektive Interreg-program omfattar.",
+    "description": "EU-program för gränsöverskridande och transnationellt samarbete kring innovation, miljö, klimat, turism och regional utveckling.",
+    "fundingType": "Bidrag",
+    "lastChecked": "30 oktober 2026",
+    "applicationStatus": "varies",
+    "basicRequirements": [
+      "Projektet ska hantera en gemensam gränsöverskridande eller transnationell utmaning.",
+      "Partner i minst ett annat land krävs normalt.",
+      "Företaget måste vara verksamt i programmets geografiska område.",
+      "Kostnader, medfinansiering och ansökningsperiod styrs av respektive Interreg-program."
+    ],
+    "applicationStatusNote": "Varje Interreg-program har egna ansökningsomgångar och geografiska regler; kontrollera programkartan och aktuell utlysning."
+  },
+  {
+    "id": "eurostars",
+    "href": "https://www.eurekanetwork.org/programmes/eurostars/",
+    "name": "Eurostars",
+    "costs": "Forsknings- och utvecklingskostnader som godkänns i den aktuella utlysningen.",
+    "access": "Små och medelstora företag som leder ett internationellt forsknings- och utvecklingsprojekt.",
+    "amount": "Finansiering och stödnivå varierar mellan länder och utlysningar.",
+    "region": "EU-stöd",
+    "target": "Innovativa små och medelstora företag med egen forsknings- och utvecklingsverksamhet.",
+    "themes": [
+      "Forskning och innovation",
+      "Digitalisering och AI"
+    ],
+    "sectors": "Forskning, teknik, produkt- och tjänsteutveckling i flera branscher.",
+    "category": "Innovation, teknik och digitalisering",
+    "partners": "Internationellt samarbete med företag eller forskningsaktörer krävs.",
+    "authority": "Eureka Network och nationella finansiärer",
+    "coFunding": "Företaget behöver kunna finansiera sin del av projektkostnaden.",
+    "description": "Stödjer internationella forsknings- och utvecklingsprojekt som leds av innovativa små och medelstora företag med kommersiell potential.",
+    "fundingType": "Bidrag",
+    "applicationStatus": "varies",
+    "basicRequirements": [
+      "Företaget ska vara ett innovativt litet eller medelstort företag.",
+      "Företaget ska ha en egen forsknings- och utvecklingsverksamhet.",
+      "Projektet ska genomföras i internationellt samarbete.",
+      "Projektet ska ha kommersiell potential.",
+      "Företaget ska kunna visa ekonomisk förmåga att genomföra projektet."
+    ],
+    "applicationStatusNote": "Ansökningsperioder och nationella finansieringsvillkor varierar mellan utlysningar."
+  },
+  {
+    "region": "EU-stöd",
+    "fundingType": "Bidrag",
+    "applicationStatus": "varies",
+    "lastChecked": "11 november 2026",
+    "id": "life",
+    "name": "LIFE",
+    "href": "https://cinea.ec.europa.eu/programmes/life_en",
+    "category": "EU-bidrag",
+    "themes": [
+      "Energi och klimatomställning",
+      "Forskning och innovation"
+    ],
+    "description": "LIFE är EU:s program för miljö- och klimatåtgärder och finansierar projekt som visar och sprider lösningar för en hållbar omställning.",
+    "target": "Offentliga och privata organisationer, inklusive företag, etablerade i EU.",
+    "sectors": "Miljö, natur, klimat, energiomställning och hållbar utveckling.",
+    "costs": "Demonstrations- och pilotprojekt inom miljö, natur, klimatanpassning, utsläppsminskning och energiomställning.",
+    "amount": "Medfinansieringsgraden anges i respektive utlysning (vanligtvis 60 procent). Kontrolleras mot aktuell utlysning.",
+    "coFunding": "Ja, projektet ska medfinansieras.",
+    "partners": "Inte alltid – det beror på delprogram och utlysning.",
+    "access": "Ansökan lämnas till CINEA enligt den utlysning projektet passar.",
+    "geography": "Projektet ska genomföras i programmets deltagarländer.",
+    "authority": "CINEA (Europeiska kommissionens genomförandeorgan för klimat, infrastruktur och miljö)",
+    "basicRequirements": [
+      "Projektet ska passa ett av LIFE:s delprogram.",
+      "Projektet ska uppfylla den aktuella utlysningens villkor.",
+      "Sökanden ska vara etablerad i ett deltagarland.",
+      "Projektet ska kunna medfinansieras."
+    ],
+    "applicationStatusNote": "Återkommande utlysning. Att programmet finns innebär inte att det finns en öppen ansökningsomgång – aktuell status kontrolleras mot respektive utlysning."
+  },
+  {
+    "region": "EU-stöd",
+    "fundingType": "Bidrag",
+    "applicationStatus": "varies",
+    "lastChecked": "11 november 2026",
+    "id": "innovation-fund",
+    "name": "Innovation Fund",
+    "href": "https://climate.ec.europa.eu/areas-action/eu-funding-climate-action/innovation-fund_en",
+    "category": "EU-bidrag",
+    "themes": [
+      "Energi och klimatomställning",
+      "Forskning och innovation"
+    ],
+    "description": "Innovation Fund finansierar innovativ teknik som minskar utsläppen av växthusgaser, med fokus på att få ut ny klimatteknik på marknaden.",
+    "target": "Företag och organisationer med innovativa projekt för utsläppsminskning; utlysningarna riktar sig ofta till större investeringsprojekt.",
+    "sectors": "Klimatteknik, förnybar energi, energilagring och industriella processer.",
+    "costs": "Investeringar i innovativ koldioxidsnål teknik, förnybar energi, energilagring och industriella processer.",
+    "amount": "Bidrag kan täcka upp till 60 procent av relevanta kostnader enligt fondens regler. Kontrolleras mot aktuell utlysning.",
+    "coFunding": "Ja, resterande kostnader ska finansieras av sökanden.",
+    "partners": "Nej, men konsortier är möjliga.",
+    "access": "Ansökan lämnas till Europeiska kommissionen via CINEA enligt aktuell utlysning.",
+    "geography": "Projekt inom EU och de länder som kopplats till fonden.",
+    "authority": "Europeiska kommissionen via CINEA",
+    "basicRequirements": [
+      "Projektet ska vara tillräckligt innovativt.",
+      "Projektet ska vara moget för att kunna genomföras.",
+      "Projektet ska leda till betydande utsläppsminskningar.",
+      "Resterande kostnader ska vara finansierade."
+    ],
+    "applicationStatusNote": "Återkommande utlysning. Att programmet finns innebär inte att det finns en öppen ansökningsomgång – aktuell status kontrolleras mot respektive utlysning."
+  },
+  {
+    "region": "EU-stöd",
+    "fundingType": "Bidrag",
+    "applicationStatus": "varies",
+    "lastChecked": "11 november 2026",
+    "id": "horizon-europe-eic",
+    "name": "Horizon Europe och EIC Accelerator",
+    "href": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+    "category": "EU-bidrag",
+    "themes": [
+      "Forskning och innovation",
+      "Digitalisering och AI",
+      "Investeringar och expansion"
+    ],
+    "description": "EIC Accelerator inom Horizon Europe stöttar startups och småföretag med banbrytande innovationer och hög tillväxtpotential.",
+    "target": "Startups och små och medelstora företag, inklusive enskilda företag.",
+    "sectors": "Avancerad teknik, digitalisering, hälsa, industri och klimat.",
+    "costs": "Teknik- och produktutveckling, demonstration och marknadslansering av innovationer.",
+    "amount": "Bidrag på upp till 2,5 miljoner euro (70 procent av stödberättigande kostnader) samt möjlig investering via EIC-fonden. Kontrolleras mot aktuell utlysning.",
+    "coFunding": "Ja, den del av kostnaderna som bidraget inte täcker.",
+    "partners": "Nej, ett enskilt företag kan söka.",
+    "access": "Ansökan sker i flera steg direkt till EIC.",
+    "geography": "Företaget ska vara etablerat i ett Horisont Europa-land.",
+    "authority": "Europeiska innovationsrådet (EIC) och EISMEA",
+    "basicRequirements": [
+      "Innovationen ska vara banbrytande.",
+      "Företaget ska ha hög tillväxtpotential.",
+      "Ansökan ska lämnas i de steg EIC Accelerator kräver.",
+      "Företaget ska kunna visa hur projektet ska genomföras."
+    ],
+    "applicationStatusNote": "Återkommande utlysning. Att programmet finns innebär inte att det finns en öppen ansökningsomgång – aktuell status kontrolleras mot respektive utlysning."
+  }
+]
