@@ -498,7 +498,7 @@ a.tn-tool:hover{background:#f3f8f7}
 .vn-all-support{margin:20px 0 0;text-align:center;font-size:1rem;line-height:1.55}
 .vn-all-support a{color:#0b2545;font-weight:700;text-decoration:underline;text-decoration-color:#49b98a;text-decoration-thickness:2px;text-underline-offset:4px}
 .vn-all-support a:hover{color:#2f8f68}
-/* Process cards (from Tillväxt Nord, in Tillväxtcentrum colors) */
+/* Process cards (from Tillväxt Nord, in Tillväxt Nord colors) */
 .home-extension-process{background:linear-gradient(180deg,#ddf5f4 0%,#f4f7fb 100%)}
 .home-extension-process .section-heading{text-align:left;align-items:flex-start;margin-left:0;margin-right:0;max-width:700px}
 .home-extension-process .section-heading p{margin-left:0;margin-right:0}
@@ -563,7 +563,7 @@ a.tn-tool:hover{background:#f3f8f7}
 .fou__source a{color:#00005e;font-weight:700}
 @media (min-width:640px){.fou__fields{grid-template-columns:1fr 1fr}.fou__field--wide{grid-column:1/-1}.fou__card,.fou__lead{padding:40px}}
 
-/* Varför Tillväxtcentrum */
+/* Varför Tillväxt Nord */
 .why-tc{padding-block:72px;background:#fff}
 .why-tc__title{margin-bottom:28px}
 .why-tc__table-wrap{max-width:860px;margin-inline:auto;border:1px solid #dfe7ef;border-radius:14px;overflow:hidden;background:#fff}

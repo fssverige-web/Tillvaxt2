@@ -1,6 +1,6 @@
-# Tillväxtcentrum
+# Tillväxt Nord
 
-Webbplats för Tillväxtcentrum – rådgivning inom statliga stöd, bidrag och EU-finansiering.
+Webbplats för Tillväxt Nord – rådgivning inom statliga stöd, bidrag och EU-finansiering.
 
 ## Utveckling
 
