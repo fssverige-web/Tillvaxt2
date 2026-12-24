@@ -12,28 +12,32 @@ const GROUPS = [
 export function SupportOverview() {
   return (
     <div className="so">
-      {GROUPS.map(({ region, mark }) => {
+      {GROUPS.map(({ region, mark }, index) => {
         const list = programs.filter((p) => p.region === region);
         if (!list.length) return null;
-        const titleId = `so-${mark.toLowerCase()}`;
         return (
-          <section key={region} className="so-group" aria-labelledby={titleId}>
-            <h2 id={titleId} className="so-group__title">
+          <details key={region} className="so-dropdown" open={index === 0}>
+            <summary className="so-dropdown__trigger">
               <span className="so-group__mark" aria-hidden="true">{mark}</span>
-              {region}
-            </h2>
-            <ul className="so-grid">
+              <span className="so-dropdown__label">
+                {region}
+                <small>{list.length} stöd</small>
+              </span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <ul className="so-dropdown__menu">
               {list.map((p) => (
-                <li key={p.id} className="so-card">
-                  <a className="so-card__link" href={`/stod/${p.id}`}>
+                <li key={p.id}>
+                  <a href={`/stod/${p.id}`}>
                     <strong>{p.name}</strong>
                     {p.fundingType ? <span>{p.fundingType}</span> : null}
-                    {p.description ?? p.intro?.[0] ? <p>{p.description ?? p.intro?.[0]}</p> : null}
                   </a>
                 </li>
               ))}
             </ul>
-          </section>
+          </details>
         );
       })}
       <p className="so-notice">
