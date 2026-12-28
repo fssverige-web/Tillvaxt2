@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SitePage } from "@/components/SitePage";
-import { RioCalculator } from "@/components/RioCalculator";
+import { RioWizard } from "@/components/RioWizard";
 
 const TITLE = "Verktyg: beräkna investeringsstöd – Tillväxt Nord";
 const DESC = "Beräkna hur mycket ni kan få tillbaka i investeringsstöd. Gäller företag i stödberättigade regioner. Preliminär bedömning – kostnadsfri analys.";
@@ -26,7 +26,7 @@ export const Route = createFileRoute("/verktyg")({
 function Verktyg() {
   return (
     <SitePage html="">
-      <RioCalculator />
+      <RioWizard />
     </SitePage>
   );
 }

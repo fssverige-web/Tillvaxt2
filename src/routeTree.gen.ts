@@ -18,6 +18,8 @@ import { Route as SaArbetarViRouteImport } from './routes/sa-arbetar-vi'
 import { Route as StodguidenRouteImport } from './routes/stodguiden'
 import { Route as VerktygRouteImport } from './routes/verktyg'
 import { Route as StodIdRouteImport } from './routes/stod.$id'
+import { Route as TillvaxtinsikterIndexRouteImport } from './routes/tillvaxtinsikter.index'
+import { Route as TillvaxtinsikterSlugRouteImport } from './routes/tillvaxtinsikter.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -64,6 +66,16 @@ const StodIdRoute = StodIdRouteImport.update({
   path: '/stod/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TillvaxtinsikterIndexRoute = TillvaxtinsikterIndexRouteImport.update({
+  id: '/tillvaxtinsikter/',
+  path: '/tillvaxtinsikter/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TillvaxtinsikterSlugRoute = TillvaxtinsikterSlugRouteImport.update({
+  id: '/tillvaxtinsikter/$slug',
+  path: '/tillvaxtinsikter/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -75,6 +87,8 @@ export interface FileRoutesByFullPath {
   '/stodguiden': typeof StodguidenRoute
   '/verktyg': typeof VerktygRoute
   '/stod/$id': typeof StodIdRoute
+  '/tillvaxtinsikter/$slug': typeof TillvaxtinsikterSlugRoute
+  '/tillvaxtinsikter/': typeof TillvaxtinsikterIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -86,6 +100,8 @@ export interface FileRoutesByTo {
   '/stodguiden': typeof StodguidenRoute
   '/verktyg': typeof VerktygRoute
   '/stod/$id': typeof StodIdRoute
+  '/tillvaxtinsikter/$slug': typeof TillvaxtinsikterSlugRoute
+  '/tillvaxtinsikter': typeof TillvaxtinsikterIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -98,6 +114,8 @@ export interface FileRoutesById {
   '/stodguiden': typeof StodguidenRoute
   '/verktyg': typeof VerktygRoute
   '/stod/$id': typeof StodIdRoute
+  '/tillvaxtinsikter/$slug': typeof TillvaxtinsikterSlugRoute
+  '/tillvaxtinsikter/': typeof TillvaxtinsikterIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -111,6 +129,8 @@ export interface FileRouteTypes {
     | '/stodguiden'
     | '/verktyg'
     | '/stod/$id'
+    | '/tillvaxtinsikter/$slug'
+    | '/tillvaxtinsikter/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -122,6 +142,8 @@ export interface FileRouteTypes {
     | '/stodguiden'
     | '/verktyg'
     | '/stod/$id'
+    | '/tillvaxtinsikter/$slug'
+    | '/tillvaxtinsikter'
   id:
     | '__root__'
     | '/'
@@ -133,6 +155,8 @@ export interface FileRouteTypes {
     | '/stodguiden'
     | '/verktyg'
     | '/stod/$id'
+    | '/tillvaxtinsikter/$slug'
+    | '/tillvaxtinsikter/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -145,6 +169,8 @@ export interface RootRouteChildren {
   StodguidenRoute: typeof StodguidenRoute
   VerktygRoute: typeof VerktygRoute
   StodIdRoute: typeof StodIdRoute
+  TillvaxtinsikterSlugRoute: typeof TillvaxtinsikterSlugRoute
+  TillvaxtinsikterIndexRoute: typeof TillvaxtinsikterIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -212,6 +238,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof StodIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/tillvaxtinsikter/': {
+      id: '/tillvaxtinsikter/'
+      path: '/tillvaxtinsikter'
+      fullPath: '/tillvaxtinsikter/'
+      preLoaderRoute: typeof TillvaxtinsikterIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tillvaxtinsikter/$slug': {
+      id: '/tillvaxtinsikter/$slug'
+      path: '/tillvaxtinsikter/$slug'
+      fullPath: '/tillvaxtinsikter/$slug'
+      preLoaderRoute: typeof TillvaxtinsikterSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -225,6 +265,8 @@ const rootRouteChildren: RootRouteChildren = {
   StodguidenRoute: StodguidenRoute,
   VerktygRoute: VerktygRoute,
   StodIdRoute: StodIdRoute,
+  TillvaxtinsikterSlugRoute: TillvaxtinsikterSlugRoute,
+  TillvaxtinsikterIndexRoute: TillvaxtinsikterIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
