@@ -463,9 +463,14 @@ a.tn-tool:hover{background:#f3f8f7}
 .vn-agency-note button:hover{border-color:#49b98a;color:#2f8f68}
 
 /* Logotype: light geometric lettering, independent of page typography. */
-@font-face{font-family:"TC Logotype";src:url("/site/logo-manrope.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
-.brand .brand__text strong{font-family:"TC Logotype",Arial,Helvetica,sans-serif;font-weight:400;font-size:22px;line-height:1.2;letter-spacing:0;white-space:nowrap;color:var(--logo-lettering)}
-@media(max-width:560px){.brand .brand__text strong{font-size:19px}}
+@font-face{font-family:"TN Logotype";src:url("/site/logo-inter-500.woff2") format("woff2");font-style:normal;font-weight:500;font-display:swap}
+/* Proportions in em are measured from the TillväxtNord reference artwork so mark and wordmark scale together. */
+.brand{font-size:24px;gap:.31em;align-items:center}
+.brand .brand__mark{align-self:center;width:1.11em;height:.94em;gap:.094em;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+.brand .brand__mark i{border-radius:.067em;background:#fff}
+.brand .brand__mark i:nth-child(3){background:#cfd9e6}
+.brand .brand__text strong{font-family:"TN Logotype","Inter",Arial,Helvetica,sans-serif;font-weight:500;font-size:1em;line-height:1;letter-spacing:-.01em;white-space:nowrap;color:#fff}
+@media(max-width:560px){.brand{font-size:20px}}
 /* Animated hero heading (inspired by Tillväxt Nord) */
 .hero-title-motion .hero-line{display:block}
 .hero-accent{position:relative;display:inline-block!important;padding:0 .08em;z-index:0}
