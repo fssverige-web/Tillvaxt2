@@ -54,6 +54,19 @@ function Index() {
     const notice = el.querySelector<HTMLElement>(".cookie-notice");
     const consent = document.cookie.match(/tc_cookie_consent=(\w+)/)?.[1];
     if (notice && consent) notice.style.display = "none";
+
+    const newsList = el.querySelector<HTMLElement>("#nf-news-list");
+    const newsArrows = el.querySelectorAll<HTMLButtonElement>("[data-news-scroll]");
+    const updateNewsArrows = () => {
+      if (!newsList) return;
+      const max = newsList.scrollWidth - newsList.clientWidth - 1;
+      newsArrows.forEach((b) => {
+        b.disabled = b.dataset["newsScroll"] === "-1" ? newsList.scrollLeft <= 0 : newsList.scrollLeft >= max;
+      });
+    };
+    updateNewsArrows();
+    newsList?.addEventListener("scroll", updateNewsArrows, { passive: true });
+    window.addEventListener("resize", updateNewsArrows);
     const onClick = (e: MouseEvent) => {
       const t = e.target as HTMLElement;
       const btn = t.closest<HTMLElement>(".cookie-notice button[data-consent]");
@@ -62,6 +75,12 @@ function Index() {
         document.cookie = `tc_cookie_consent=${v}; max-age=15552000; path=/; SameSite=Lax`;
         if (v === "necessary") document.cookie = "tc_language=; max-age=0; path=/";
         notice.style.display = "none";
+      }
+      const arrow = t.closest<HTMLButtonElement>("[data-news-scroll]");
+      if (arrow && newsList) {
+        const dir = Number(arrow.dataset["newsScroll"]);
+        const step = newsList.querySelector("li")?.getBoundingClientRect().width ?? newsList.clientWidth;
+        newsList.scrollBy({ left: dir * (step + 16) });
       }
       const lang = t.closest<HTMLButtonElement>(".language-option");
       if (lang) {
@@ -156,6 +175,8 @@ function Index() {
       input?.removeEventListener("input", onInput);
       clearTimeout(timer);
       el.removeEventListener("submit", onSubmit);
+      newsList?.removeEventListener("scroll", updateNewsArrows);
+      window.removeEventListener("resize", updateNewsArrows);
     };
   }, [submit, lookup]);
 
