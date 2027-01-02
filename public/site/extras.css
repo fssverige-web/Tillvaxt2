@@ -825,3 +825,18 @@ a.tn-tool:hover{background:#f3f8f7}
 @media (max-width:560px){.ins-grid{grid-template-columns:1fr}}
 .clients__item:nth-child(5) .clients__logo{height:30px}
 .clients__item:nth-child(6) .clients__logo{height:38px}
+
+/* Full-bleed, advisory-led hero inspired by premium financial services layouts. */
+.hero--fisher-inspired{position:relative;isolation:isolate;overflow:hidden;background:#073b35;color:#fff;border:0}
+.hero--fisher-inspired .hero__inner{position:relative;z-index:1;display:block!important;min-height:560px!important;padding-block:88px 76px!important}
+.hero--fisher-inspired .hero__copy{position:relative;z-index:2;max-width:560px}
+.hero--fisher-inspired .hero__copy h1{margin:0 0 24px;max-width:16ch;color:#fff;font-family:Arial,Helvetica,sans-serif;font-size:clamp(2.7rem,5.2vw,4.2rem);font-weight:400;line-height:1.08;letter-spacing:-.035em;text-wrap:balance}
+.hero--fisher-inspired .hero__copy>p{max-width:48ch;margin:0 0 32px;color:rgba(255,255,255,.9);font-size:clamp(1rem,1.45vw,1.2rem);line-height:1.6}
+.hero--fisher-inspired .hero__actions .button{min-height:52px;border-radius:3px;padding:14px 25px;box-shadow:none}
+.hero--fisher-inspired .hero__actions .button--mint{background:#008568;color:#fff}
+.hero--fisher-inspired .hero__actions .button--mint:hover{background:#006c56}
+.hero--fisher-inspired .hero__actions .button--ghost{border:1px solid rgba(255,255,255,.72);background:transparent;color:#fff}
+.hero--fisher-inspired .hero-photo{position:absolute;z-index:0;inset:0 auto 0 calc(50% - 50vw);width:100vw;height:100%!important;min-height:0!important;max-height:none!important;aspect-ratio:auto!important;margin:0;border:0;border-radius:0;box-shadow:none;overflow:hidden}
+.hero--fisher-inspired .hero-photo img{object-fit:cover;object-position:right center;border-radius:0;box-shadow:none}
+.hero--fisher-inspired .hero-photo::before{content:"";position:absolute;z-index:1;inset:0;height:auto;background:linear-gradient(90deg,#073b35 0%,rgba(7,59,53,.94) 31%,rgba(7,59,53,.76) 48%,rgba(7,59,53,.24) 76%,rgba(7,59,53,.08) 100%)}
+@media(max-width:760px){.hero--fisher-inspired .hero__inner{min-height:680px;padding-block:48px 56px}.hero--fisher-inspired .hero__copy{max-width:100%}.hero--fisher-inspired .hero__copy h1{max-width:12ch;font-size:clamp(2.5rem,9vw,3.5rem)}.hero--fisher-inspired .hero-photo img{object-position:72% center}.hero--fisher-inspired .hero-photo::before{background:linear-gradient(180deg,rgba(7,59,53,.94) 0%,rgba(7,59,53,.88) 39%,rgba(7,59,53,.45) 72%,rgba(7,59,53,.2) 100%)}}
